@@ -23,7 +23,7 @@ export default function Contact() {
       icon: Instagram,
       label: "Instagram",
       value: "hannahmay.dev",
-      href: "#",
+      href: "https://www.instagram.com/hanamenggg/",
     },
     {
       icon: Facebook,
